@@ -1,0 +1,25 @@
+authentication in a better way:
+
+1.give the user back  token on signup/signin
+2.ask the user to send back the token in all the future requests
+3.when the user logs out ,ask the user to forget the token(or revoek it from the  backend)
+
+
+
+json web tokens:
+diff from hashing and encryption
+
+uses jsontakes the context and gives a token
+no protection and all....
+just a long string
+ 3 parts
+
+
+
+ ok the work flow
+ user gives password
+ backend hash and match with DB
+ if present send the jwtoken to useruser stores it in the localstorage.
+
+ 
+

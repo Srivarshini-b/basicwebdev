@@ -29,3 +29,8 @@
 for(let i=0;i<allusers.length;i++){
     console.log(allusers[i]["firstName"]);
 }
+function sayhello(){
+  console.log("hello!");
+}
+setTimeout(sayhello,2*10);
+//setInterval(sayhello,1*100);
